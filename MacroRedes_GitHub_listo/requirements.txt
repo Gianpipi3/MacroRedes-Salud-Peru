@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+seaborn
+plotly
+dash
+pyarrow
+nbformat>=4.2.0
